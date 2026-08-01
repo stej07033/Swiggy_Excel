@@ -90,9 +90,20 @@ The dataset includes information such as:
 
 > Upload a dashboard screenshot to the `screenshots` folder and display it here.
 
-```markdown
-![Dashboard Preview](screenshots/dashboard.png)
-```
+## Dashboard
+<img width="967" height="722" alt="image" src="https://github.com/user-attachments/assets/da6bb0c9-c682-494f-865a-827d491dd70a" />
+
+## Kpis
+<img width="801" height="772" alt="image" src="https://github.com/user-attachments/assets/9e00b4d0-dbbf-4d3f-a928-165eefb144c3" />
+
+<img width="967" height="488" alt="image" src="https://github.com/user-attachments/assets/06a4beca-94a3-4f25-aacf-cb6b56fd0921" />
+
+<img width="1078" height="522" alt="image" src="https://github.com/user-attachments/assets/ca055648-df53-41bf-a72e-75904e22cdc4" />
+
+<img width="750" height="628" alt="image" src="https://github.com/user-attachments/assets/85fad276-8775-4e56-a20a-1c37d42f05c5" />
+
+<img width="801" height="633" alt="image" src="https://github.com/user-attachments/assets/e46417f9-7986-4549-a7c0-59a18c1fb9dd" />
+
 
 ---
 
