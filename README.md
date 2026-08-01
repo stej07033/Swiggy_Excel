@@ -4,7 +4,7 @@
 
 This project is an interactive **Swiggy Pro Dashboard** built in **Microsoft Excel** to analyze food delivery data and provide meaningful business insights. The dashboard transforms raw data into clear visualizations using Pivot Tables, Pivot Charts, KPIs, and Slicers, making it easy to explore restaurant performance, pricing, ratings, and food categories.
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/4d2a2c5f-2a84-4456-83ae-4b7e08e12a5b" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/c050c591-1854-48de-b3bb-27cadd58c1f5" />
 
 
 ---
