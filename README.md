@@ -4,6 +4,8 @@
 
 This project is an interactive **Swiggy Pro Dashboard** built in **Microsoft Excel** to analyze food delivery data and provide meaningful business insights. The dashboard transforms raw data into clear visualizations using Pivot Tables, Pivot Charts, KPIs, and Slicers, making it easy to explore restaurant performance, pricing, ratings, and food categories.
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/b19d2e2f-37c0-40dc-8719-0c0b8f54e5bd" />
+
 ---
 
 ## 🎯 Objectives
@@ -115,10 +117,61 @@ The dataset includes information such as:
 * Improved Excel data visualization and reporting skills.
 
 ---
-
 ## 👩‍💻 Author
 
-**Puram Hemalatha**
+**SAI M**
 
-If you like this project, don't forget to ⭐ star the repository!
+Aspiring **Data Analyst** passionate about transforming raw data into meaningful insights through Excel, SQL, Python, and Power BI. I enjoy building interactive dashboards, solving real-world business problems, and continuously improving my analytical and visualization skills.
+
+---
+
+## 🌐 Connect with Me
+
+* **GitHub:** https://github.com/stej07033
+* **LinkedIn:** https://www.linkedin.com/in/madanapalli-sai-19b835389
+
+---
+
+## 💻 Technical Skills
+
+### 📊 Data Analytics
+
+* Microsoft Excel
+* Pivot Tables
+* Pivot Charts
+* Power Query
+* Data Cleaning
+* Data Visualization
+* KPI Dashboard Development
+
+### 🗄️ Database
+
+* SQL
+* PostgreSQL
+* MySQL
+
+### 🐍 Programming
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+
+### 📈 Business Intelligence
+
+* Power BI (Learning)
+
+### 🛠️ Tools
+
+* Git
+* GitHub
+* Visual Studio Code
+* pgAdmin 4
+
+---
+
+## ⭐ Support
+
+If you found this project useful, please consider **starring ⭐ this repository** and connecting with me on GitHub and LinkedIn.
+
 
